@@ -58,10 +58,10 @@ export const CommunitySection = () => {
               <div className="rounded-3xl overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-500 animate-fade-in" style={{ animationDelay: "300ms" }}>
                 <img
                   src={community1}
-                  alt="Grupo de alumnos celebrando en el escenario"
+                  alt="Alumnos y profesores posando en el escenario al final de un show"
                   className="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
                   width={1200}
-                  height={900}
+                  height={860}
                   loading="lazy"
                   decoding="async"
                 />
