@@ -17,8 +17,8 @@ export const VideoSection = () => {
           <div className="relative rounded-3xl overflow-hidden shadow-2xl animate-fade-in" style={{ paddingBottom: "56.25%" }}>
             <iframe
               className="absolute top-0 left-0 w-full h-full"
-              src="https://www.youtube.com/embed/xEDYK94RJgQ"
-              title="Rumbo Sur - Shows y presentaciones"
+              src="https://www.youtube.com/embed/LxQ6tLoaX9Y"
+              title="Escuela de Canto Rumbo Sur - Show fin de año, talentos 2026"
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
               allowFullScreen
             />
